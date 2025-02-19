@@ -11,4 +11,4 @@ Tarkvara, mis kasutab reaalajas andmeid (andurid, kaamerad) liikluse analüüsim
 Optimeeritud algoritmid, mis kohandavad fooritsükleid vastavalt liiklusolukorrale.
 Veebiliides fooride juhtimiseks ja andmete monitoorimiseks.
 
-- [Arhitektuur](https://github.com/q1zeka1q/Tarkvara_arendamine_linnafooride_juhtimiseks-/wiki/Arhitektuur)
+[Arhitektuur](https://github.com/q1zeka1q/Tarkvara_arendamine_linnafooride_juhtimiseks-/wiki/Arhitektuur)
