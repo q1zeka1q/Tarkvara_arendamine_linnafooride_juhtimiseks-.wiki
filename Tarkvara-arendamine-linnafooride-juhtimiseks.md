@@ -12,3 +12,5 @@ Optimeeritud algoritmid, mis kohandavad fooritsükleid vastavalt liiklusolukorra
 Veebiliides fooride juhtimiseks ja andmete monitoorimiseks.
 
 [Arhitektuur](https://github.com/q1zeka1q/Tarkvara_arendamine_linnafooride_juhtimiseks-/wiki/Arhitektuur)
+
+[Riskianalüüs](https://github.com/q1zeka1q/Tarkvara_arendamine_linnafooride_juhtimiseks-/wiki/Riskianal%C3%BC%C3%BCs)
