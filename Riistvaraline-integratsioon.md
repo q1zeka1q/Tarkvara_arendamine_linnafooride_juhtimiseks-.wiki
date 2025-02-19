@@ -1,4 +1,3 @@
-# Riistvaraline integratsioon
 ## Kasutatavad seadmed ja protokollid:
 
 - Liiklusandurid (LiDAR, RFID) – koguvad andmeid autode arvu ja kiiruse kohta
