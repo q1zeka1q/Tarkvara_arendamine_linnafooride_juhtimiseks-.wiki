@@ -11,5 +11,4 @@ Tarkvara, mis kasutab reaalajas andmeid (andurid, kaamerad) liikluse analüüsim
 Optimeeritud algoritmid, mis kohandavad fooritsükleid vastavalt liiklusolukorrale.
 Veebiliides fooride juhtimiseks ja andmete monitoorimiseks.
 
-## Arhitektuur
-- [Arhitektuur]()
+## [Arhitektuur]()
