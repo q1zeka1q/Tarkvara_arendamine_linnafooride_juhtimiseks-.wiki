@@ -1,4 +1,3 @@
-# Backend
 ## Kasutatud tehnoloogiad:
 
 - Flask (Python) või Node.js (Express.js) – API-de haldamiseks
