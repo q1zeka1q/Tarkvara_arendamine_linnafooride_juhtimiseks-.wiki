@@ -11,7 +11,7 @@
 | Tarkvara vead | Järsk süsteemi krahh | Kõrge | Kõrge | Pidev testimine ja CI/CD protsess |
 | Kasutajaliidese probleemid | Halvenenud kasutajakogemus | Madal | Keskmine | UX/UI testimine |
 | Juriidilised probleemid | Ei järgita andmekaitse seadusi | Madal | Kõrge | GDPR nõuete järgimine |
-| Vigased andmesideühendused | Server ei saa reaalajas andmeid | Keskmine | Kõrge | Alternatiivsed ühenduskanalid (5G, WiFi, MQTT) |
+| Vigased andmesideühendused | Server ei saa reaalajas andmeid | Keskmine | Kõrge | Alternatiivsed ühenduskanalid (5G, WiFi) |
 | Riistvaraline riknemine | Süsteem lakkab töötamast | Madal | Kõrge | Regulaarsed hooldustööd ja varuosad |
 | Liiklusolude muutused | Algoritm ei suuda kohaneda uute oludega | Keskmine | Keskmine | Masinõppepõhised optimeerimised |
 | Hädaolukorrad | Foorid ei tööta õigesti avariisituatsioonides | Keskmine | Kõrge | Hädaolukorra režiimi lisamine |
