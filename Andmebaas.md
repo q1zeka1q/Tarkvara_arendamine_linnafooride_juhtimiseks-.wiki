@@ -1,4 +1,3 @@
-# Andmebaas
 ## Valitud andmebaas:
 
 - PostgreSQL – relatsiooniline andmebaas liiklusandmete salvestamiseks
