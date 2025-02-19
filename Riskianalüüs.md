@@ -17,3 +17,4 @@
 | Hädaolukorrad | Foorid ei tööta õigesti avariisituatsioonides | Keskmine | Kõrge | Hädaolukorra režiimi lisamine |
 
 ---
+[Avalehele](https://github.com/q1zeka1q/Tarkvara_arendamine_linnafooride_juhtimiseks-/wiki/Tarkvara-arendamine-linnafooride-juhtimiseks)
