@@ -10,3 +10,6 @@ Ei ole tsentraalset süsteemi, mis suudaks olukorda optimeerida.
 Tarkvara, mis kasutab reaalajas andmeid (andurid, kaamerad) liikluse analüüsimiseks.
 Optimeeritud algoritmid, mis kohandavad fooritsükleid vastavalt liiklusolukorrale.
 Veebiliides fooride juhtimiseks ja andmete monitoorimiseks.
+
+## Arhitektuur
+- [Arhitektuur]()
