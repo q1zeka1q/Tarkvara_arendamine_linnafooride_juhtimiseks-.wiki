@@ -1,4 +1,3 @@
-# Frontend
 ## Kasutatud tehnoloogiad:
 
 - React.js – peamine raamistik kasutajaliidese jaoks
